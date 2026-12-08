@@ -24,7 +24,7 @@ export function isPublicEvent(event: CollectionEntry<"events">): boolean {
 
 /** A public event with body text gets a page of its own at /events/<slug>/. */
 export function hasEventPage(event: CollectionEntry<"events">): boolean {
-  return isPublicEvent(event) && Boolean(event.body?.trim());
+  return (isPublicEvent(event) || isPastEvent(event)) && Boolean(event.body?.trim());
 }
 
 function eventHasEnded(event: CollectionEntry<"events">, now: Date): boolean {
@@ -50,12 +50,9 @@ export function isPastEvent(
   event: CollectionEntry<"events">,
   now = new Date(),
 ): boolean {
-  const isPublicArchiveEvent =
-    event.data.publish_on_site === true &&
-    Boolean(registrationLink(event)) &&
-    (event.data.status === "live" || event.data.status === "completed");
+  if (event.data.status === "completed") return event.data.publish_on_site === true;
 
-  return isPublicArchiveEvent && (event.data.status === "completed" || eventHasEnded(event, now));
+  return isPublicEvent(event) && eventHasEnded(event, now);
 }
 
 export function isPublishedLog(log: CollectionEntry<"logs">): boolean {

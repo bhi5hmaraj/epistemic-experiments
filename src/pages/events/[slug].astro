@@ -1,7 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
-import { hasEventPage, registrationLink } from "../../lib/content";
+import { hasEventPage, isUpcomingEvent, registrationLink } from "../../lib/content";
 
 export async function getStaticPaths() {
   const events = (await getCollection("events")).filter(hasEventPage);
@@ -18,7 +18,7 @@ interface Props {
 
 const { event } = Astro.props;
 const { Content } = await render(event);
-const link = registrationLink(event);
+const link = isUpcomingEvent(event) ? registrationLink(event) : undefined;
 ---
 
 <ArticleLayout

@@ -141,7 +141,7 @@ Do not weaken public visibility filters.
 
 ### Events
 
-Events are listed publicly only when all conditions are true:
+Upcoming events are listed publicly only when all conditions are true:
 
 ```ts
 event.data.status === "live" &&
@@ -149,6 +149,7 @@ event.data.publish_on_site === true &&
 Boolean(registrationLink(event)) // a Luma URL, or a registration_url such as a Google Form
 ```
 
+- Completed events with `publish_on_site: true` stay in Past events without requiring a registration link. Remove stale calls to action from the event body when closing registration.
 - A public event with body text gets its own page at `/events/<slug>/`, which renders the body.
 - `date_label` replaces the exact date on cards and the event page while dates are not fixed.
 
@@ -224,4 +225,3 @@ Before shipping future design or content changes:
 5. Verify touch target sizing for new standalone actions.
 6. Optimize newly added public images before tracking them.
 7. Run `npm run check` and `npm run build`.
-

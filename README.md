@@ -74,7 +74,7 @@ Content is stored as Markdown with YAML frontmatter and validated by
 
 | Content | Directory | Public rule |
 | --- | --- | --- |
-| Events | `src/content/events/` | `status: live`, `publish_on_site: true`, and a non-empty `luma_url`. |
+| Events | `src/content/events/` | Upcoming: `status: live`, `publish_on_site: true`, and a registration link. Completed events with `publish_on_site: true` can stay in Past events without one. |
 | Experiment logs | `src/content/logs/` | `status: published`. |
 | Resources | `src/content/resources/` | `status: published`. |
 | Editable pages | `src/content/pages/` | Rendered directly on their route. |
