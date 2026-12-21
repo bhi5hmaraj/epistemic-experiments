@@ -2,11 +2,13 @@
 title: "EE Alignment Retreat 3.0"
 slug: "ee-alignment-retreat-3"
 status: "live"
-summary: "Four days this November or December, hosted by the people who come: a cognitive gym, walks in the forest, and big questions about the future of AI and how we can be prepared. Fill the expression of interest form by 10 October."
-date: "2026-11-13"
-date_label: "Mid November to early December 2026 (tentative)"
+summary: "Our third residential retreat in Ooty, hosted by the people who came: a cognitive gym, walks in the forest, and big questions about the future of AI and how we can be prepared. It ran from 27 November to 2 December 2026."
+date: "2026-11-27"
+date_label: "27 November to 2 December 2026"
+start_at: "2026-11-27T00:00:00+05:30"
+end_at: "2026-12-02T23:59:00+05:30"
 timezone: "Asia/Kolkata"
-format: "Residential retreat, four days"
+format: "Residential retreat"
 location_type: "in_person"
 location_note: "Ooty, Nilgiris"
 topics:
@@ -24,6 +26,13 @@ publish_on_site: true
 privacy_level: "normal"
 recording_policy: "not_recorded"
 ---
+
+## Update
+
+The retreat happened from 27 November to 2 December 2026 in Ooty. Thank you to everyone who
+came and hosted sessions.
+
+The rest of this page is the original announcement, kept as it was.
 
 ## What this retreat is about
 
